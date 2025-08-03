@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bcdsqkhk0tmyu" path="res://assests/grass_dirt_blockout_tileset.png" id="1_fu4i3"]
 [ext_resource type="Texture2D" uid="uid://c1t4vjpoq4nyb" path="res://assests/grass_dirt_tileset.png" id="2_hjoap"]
-[ext_resource type="Script" path="res://node_types/tile_map_dual.gd" id="3_j0dyi"]
+[ext_resource type="Script" uid="uid://n0lamd2crof5" path="res://node_types/tile_map_dual.gd" id="3_j0dyi"]
 [ext_resource type="Texture2D" uid="uid://dysr2gclbri71" path="res://assests/deco_tiles.png" id="4_wr8gd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pm2j0"]

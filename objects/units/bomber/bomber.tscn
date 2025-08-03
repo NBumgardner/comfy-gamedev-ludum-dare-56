@@ -1,8 +1,8 @@
 [gd_scene load_steps=11 format=3 uid="uid://b4fedx0v1ihs8"]
 
 [ext_resource type="Texture2D" uid="uid://bpatwe60100nl" path="res://assests/bomb_gobbo.png" id="1_bv2pn"]
-[ext_resource type="Script" path="res://objects/units/bomber/bomber.gd" id="1_xpofu"]
-[ext_resource type="Script" path="res://addons/beehave/blackboard.gd" id="2_cmgnw"]
+[ext_resource type="Script" uid="uid://cy76ad06iwpp7" path="res://objects/units/bomber/bomber.gd" id="1_xpofu"]
+[ext_resource type="Script" uid="uid://b18qu2mvba3it" path="res://addons/beehave/blackboard.gd" id="2_cmgnw"]
 [ext_resource type="PackedScene" uid="uid://bgucavwgu0nex" path="res://behaviors/trees/SiegeUnitBehavior.tscn" id="3_rl6le"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wq8m8"]

@@ -1,7 +1,7 @@
 [gd_scene load_steps=11 format=3 uid="uid://cf44e83jh5ng4"]
 
 [ext_resource type="Theme" uid="uid://pn8tudlpqcyc" path="res://game_ui_theme.tres" id="1_fh865"]
-[ext_resource type="Script" path="res://scenes/win_screen/win_screen.gd" id="1_i7s50"]
+[ext_resource type="Script" uid="uid://cqs46fmjww752" path="res://scenes/win_screen/win_screen.gd" id="1_i7s50"]
 [ext_resource type="Texture2D" uid="uid://da8l87i1n78s2" path="res://particles/soft_circle.tres" id="3_se08j"]
 [ext_resource type="PackedScene" uid="uid://bt8p4a8oaj6cp" path="res://scenes/main_gameplay/background_canvas_layer.tscn" id="3_t3rq1"]
 [ext_resource type="PackedScene" uid="uid://cxuqj4y61ir8x" path="res://objects/crown_gauge/crown_gauge.tscn" id="5_c37t3"]
@@ -128,11 +128,11 @@ text = "Main Menu"
 position = Vector2(70, 119)
 scale = Vector2(0.5, 0.5)
 amount = 64
+texture = ExtResource("3_se08j")
 lifetime = 2.0
 explosiveness = 1.0
 randomness = 1.0
 lifetime_randomness = 0.1
-texture = ExtResource("3_se08j")
 spread = 180.0
 gravity = Vector2(0, 0)
 initial_velocity_min = 200.0
@@ -146,12 +146,12 @@ color = Color(1, 0, 1, 1)
 position = Vector2(187, 72)
 scale = Vector2(0.5, 0.5)
 amount = 64
+texture = ExtResource("3_se08j")
 lifetime = 2.0
 preprocess = 0.3
 explosiveness = 1.0
 randomness = 1.0
 lifetime_randomness = 0.1
-texture = ExtResource("3_se08j")
 spread = 180.0
 gravity = Vector2(0, 0)
 initial_velocity_min = 200.0
@@ -165,12 +165,12 @@ color = Color(0, 1, 1, 1)
 position = Vector2(415, 270)
 scale = Vector2(0.5, 0.5)
 amount = 64
+texture = ExtResource("3_se08j")
 lifetime = 2.0
 preprocess = 0.6
 explosiveness = 1.0
 randomness = 1.0
 lifetime_randomness = 0.1
-texture = ExtResource("3_se08j")
 spread = 180.0
 gravity = Vector2(0, 0)
 initial_velocity_min = 200.0
@@ -184,12 +184,12 @@ color = Color(1, 1, 0, 1)
 position = Vector2(341, 74)
 scale = Vector2(0.5, 0.5)
 amount = 64
+texture = ExtResource("3_se08j")
 lifetime = 2.0
 preprocess = 0.9
 explosiveness = 1.0
 randomness = 1.0
 lifetime_randomness = 0.1
-texture = ExtResource("3_se08j")
 spread = 180.0
 gravity = Vector2(0, 0)
 initial_velocity_min = 200.0
@@ -203,12 +203,12 @@ color = Color(1, 0, 0, 1)
 position = Vector2(157, 273)
 scale = Vector2(0.5, 0.5)
 amount = 64
+texture = ExtResource("3_se08j")
 lifetime = 2.0
 preprocess = 1.2
 explosiveness = 1.0
 randomness = 1.0
 lifetime_randomness = 0.1
-texture = ExtResource("3_se08j")
 spread = 180.0
 gravity = Vector2(0, 0)
 initial_velocity_min = 200.0
@@ -222,12 +222,12 @@ color = Color(0, 0, 1, 1)
 position = Vector2(493, 153)
 scale = Vector2(0.5, 0.5)
 amount = 64
+texture = ExtResource("3_se08j")
 lifetime = 2.0
 preprocess = 1.5
 explosiveness = 1.0
 randomness = 1.0
 lifetime_randomness = 0.1
-texture = ExtResource("3_se08j")
 spread = 180.0
 gravity = Vector2(0, 0)
 initial_velocity_min = 200.0

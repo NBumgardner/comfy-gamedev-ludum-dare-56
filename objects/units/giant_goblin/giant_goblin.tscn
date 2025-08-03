@@ -1,7 +1,7 @@
 [gd_scene load_steps=11 format=3 uid="uid://d36xtchr1hs8o"]
 
-[ext_resource type="Script" path="res://objects/units/goblin/goblin.gd" id="1_ermbh"]
-[ext_resource type="Script" path="res://addons/beehave/blackboard.gd" id="2_6r64d"]
+[ext_resource type="Script" uid="uid://cohgnrv1y8en6" path="res://objects/units/goblin/goblin.gd" id="1_ermbh"]
+[ext_resource type="Script" uid="uid://b18qu2mvba3it" path="res://addons/beehave/blackboard.gd" id="2_6r64d"]
 [ext_resource type="PackedScene" uid="uid://ddf31kmkx8d28" path="res://behaviors/trees/MeleeUnitBehavior.tscn" id="3_ko6yt"]
 [ext_resource type="Texture2D" uid="uid://dxhcpl7u7wx3x" path="res://assests/wet_gobbo.png" id="5_bti25"]
 

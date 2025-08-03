@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://7j0txm0hwsys"]
 
-[ext_resource type="Script" path="res://objects/buildings/brambles/brambles.gd" id="1_vq3rf"]
+[ext_resource type="Script" uid="uid://lno68lrbyv8c" path="res://objects/buildings/brambles/brambles.gd" id="1_vq3rf"]
 [ext_resource type="SpriteFrames" uid="uid://bsgl0as645loj" path="res://objects/buildings/brambles/brambles_frames.tres" id="3_l70pp"]
 [ext_resource type="PackedScene" uid="uid://bg65k1pq8wpju" path="res://objects/healthbar/healthbar.tscn" id="5_co75s"]
 

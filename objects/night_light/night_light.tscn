@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://d02i7ms25visy"]
 
-[ext_resource type="Script" path="res://objects/night_light/night_light.gd" id="1_cmpoc"]
+[ext_resource type="Script" uid="uid://cu8esvrmp4yay" path="res://objects/night_light/night_light.gd" id="1_cmpoc"]
 
 [sub_resource type="Gradient" id="Gradient_afjwi"]
 interpolation_mode = 2

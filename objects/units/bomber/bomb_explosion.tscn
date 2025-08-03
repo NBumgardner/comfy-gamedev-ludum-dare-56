@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://cs46v42adj8ib"]
 
 [ext_resource type="Texture2D" uid="uid://dg0nis1w8xci5" path="res://assests/bomb_explosion.png" id="1_ny00r"]
-[ext_resource type="Script" path="res://objects/units/bomber/bomb_explosion.gd" id="2_h5c0g"]
+[ext_resource type="Script" uid="uid://co8m3qi2dg8v0" path="res://objects/units/bomber/bomb_explosion.gd" id="2_h5c0g"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_burmj"]
 particles_animation = true

@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Blueprint" load_steps=4 format=3 uid="uid://dbgm0canyj0bk"]
 
 [ext_resource type="PackedScene" uid="uid://bs0ckeudjjvom" path="res://objects/buildings/spawner_rat/spawner_rat_hotbar.tscn" id="1_osnc7"]
-[ext_resource type="Script" path="res://resource_types/blueprint.gd" id="2_fsrkg"]
+[ext_resource type="Script" uid="uid://kspe1fjeiqtn" path="res://resource_types/blueprint.gd" id="2_fsrkg"]
 [ext_resource type="PackedScene" uid="uid://xd3tbhjjo3gt" path="res://objects/buildings/spawner_rat/spawner_rat.tscn" id="3_l5t5d"]
 
 [resource]

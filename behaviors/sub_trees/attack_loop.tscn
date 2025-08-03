@@ -1,10 +1,10 @@
 [gd_scene load_steps=6 format=3 uid="uid://crvth1acdnxn3"]
 
-[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/until_fail.gd" id="1_5q0vi"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/sequence.gd" id="2_e7gg0"]
-[ext_resource type="Script" path="res://behaviors/actions/move_to_target_action.gd" id="3_67g1i"]
-[ext_resource type="Script" path="res://behaviors/actions/damage_target_action.gd" id="4_753ci"]
-[ext_resource type="Script" path="res://behaviors/actions/recoil_from_target_action.gd" id="5_i1y6k"]
+[ext_resource type="Script" uid="uid://vti5fha4trw" path="res://addons/beehave/nodes/decorators/until_fail.gd" id="1_5q0vi"]
+[ext_resource type="Script" uid="uid://deles7ja3bx1t" path="res://addons/beehave/nodes/composites/sequence.gd" id="2_e7gg0"]
+[ext_resource type="Script" uid="uid://bt686suimxg04" path="res://behaviors/actions/move_to_target_action.gd" id="3_67g1i"]
+[ext_resource type="Script" uid="uid://d2so1od06uvxy" path="res://behaviors/actions/damage_target_action.gd" id="4_753ci"]
+[ext_resource type="Script" uid="uid://dmskdauwxcjyk" path="res://behaviors/actions/recoil_from_target_action.gd" id="5_i1y6k"]
 
 [node name="AttackLoop" type="Node"]
 script = ExtResource("1_5q0vi")

@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://dl3lrfam021ul"]
 
-[ext_resource type="Script" path="res://scenes/main_menu/main_menu.gd" id="1_te6vx"]
+[ext_resource type="Script" uid="uid://la86jg8md6pe" path="res://scenes/main_menu/main_menu.gd" id="1_te6vx"]
 [ext_resource type="PackedScene" uid="uid://bt8p4a8oaj6cp" path="res://scenes/main_gameplay/background_canvas_layer.tscn" id="2_8epkt"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ts50w"]

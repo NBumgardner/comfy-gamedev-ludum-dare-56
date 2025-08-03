@@ -1,14 +1,14 @@
 [gd_scene load_steps=13 format=3 uid="uid://h6dkd6aqquax"]
 
 [ext_resource type="Theme" uid="uid://pn8tudlpqcyc" path="res://game_ui_theme.tres" id="1_a5xqm"]
-[ext_resource type="Script" path="res://scenes/help_screen/help_scene.gd" id="1_cgh5u"]
+[ext_resource type="Script" uid="uid://c6yx52cwa3m85" path="res://scenes/help_screen/help_scene.gd" id="1_cgh5u"]
 [ext_resource type="PackedScene" uid="uid://bt8p4a8oaj6cp" path="res://scenes/main_gameplay/background_canvas_layer.tscn" id="2_0t4tw"]
-[ext_resource type="Shader" path="res://materials/expensive_palette_swap.gdshader" id="3_b4muj"]
+[ext_resource type="Shader" uid="uid://brihw3yjq1ta7" path="res://materials/expensive_palette_swap.gdshader" id="3_b4muj"]
 [ext_resource type="Texture2D" uid="uid://bvt4rkp8euckn" path="res://palette_night.png" id="4_kea3k"]
 [ext_resource type="Texture2D" uid="uid://b5jl3r10ypjqm" path="res://palette_night_transition2.png" id="5_6qipb"]
 [ext_resource type="Texture2D" uid="uid://d0gdncj3ujd12" path="res://palette_night_transition.png" id="6_gcvuq"]
 [ext_resource type="Texture2D" uid="uid://bgrp5vhsqt8cu" path="res://palette.png" id="7_xgdbr"]
-[ext_resource type="Script" path="res://scenes/main_gameplay/night_effect.gd" id="8_kcxpc"]
+[ext_resource type="Script" uid="uid://ctw0com7hhxrd" path="res://scenes/main_gameplay/night_effect.gd" id="8_kcxpc"]
 
 [sub_resource type="Gradient" id="Gradient_38snp"]
 colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0)
@@ -49,7 +49,6 @@ grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("8_kcxpc")
 time = 1.0
-lightmap = SubResource("GradientTexture2D_2kkpp")
 
 [node name="CenterContainer" type="CenterContainer" parent="."]
 layout_mode = 0

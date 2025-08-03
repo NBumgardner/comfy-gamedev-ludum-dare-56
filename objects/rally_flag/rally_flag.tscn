@@ -2,7 +2,7 @@
 
 [ext_resource type="Material" uid="uid://b28y2v178wr8r" path="res://materials/team_blue.tres" id="1_q51gi"]
 [ext_resource type="Texture2D" uid="uid://c2q22fdjn2220" path="res://assests/flag.png" id="1_rcojj"]
-[ext_resource type="Script" path="res://objects/rally_flag/rally_flag.gd" id="1_w25sl"]
+[ext_resource type="Script" uid="uid://des4dkxy0d8lk" path="res://objects/rally_flag/rally_flag.gd" id="1_w25sl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8ds0a"]
 atlas = ExtResource("1_rcojj")

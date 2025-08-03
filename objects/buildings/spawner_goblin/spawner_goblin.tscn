@@ -1,6 +1,6 @@
 [gd_scene load_steps=18 format=3 uid="uid://dc6tramyh408m"]
 
-[ext_resource type="Script" path="res://node_types/building.gd" id="1_lemn3"]
+[ext_resource type="Script" uid="uid://cxdsmvvbs50oe" path="res://node_types/building.gd" id="1_lemn3"]
 [ext_resource type="PackedScene" uid="uid://dhyrtqf8cqygs" path="res://objects/units/goblin/goblin.tscn" id="2_m4gnq"]
 [ext_resource type="Texture2D" uid="uid://lj88h87n35jc" path="res://objects/buildings/spawner_goblin/gob_house.png" id="2_rw1h5"]
 [ext_resource type="PackedScene" uid="uid://brfxkbq7b4brm" path="res://objects/spawner_node/spawner.tscn" id="4_2yc58"]

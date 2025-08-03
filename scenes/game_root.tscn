@@ -1,15 +1,15 @@
 [gd_scene load_steps=8 format=3 uid="uid://du76xo7bhdfk2"]
 
-[ext_resource type="Script" path="res://scenes/game_root.gd" id="1_waueg"]
-[ext_resource type="Shader" path="res://addons/smooth_pixel_subviewport_container/smooth_pixel_subviewport_container.gdshader" id="2_n2ft6"]
-[ext_resource type="Script" path="res://addons/smooth_pixel_subviewport_container/smooth_pixel_subviewport_container.gd" id="3_3bd26"]
+[ext_resource type="Script" uid="uid://blkggshej06hx" path="res://scenes/game_root.gd" id="1_waueg"]
+[ext_resource type="Shader" uid="uid://d258nr5kwe7xe" path="res://addons/smooth_pixel_subviewport_container/smooth_pixel_subviewport_container.gdshader" id="2_n2ft6"]
+[ext_resource type="Script" uid="uid://de2g20wty7hu8" path="res://addons/smooth_pixel_subviewport_container/smooth_pixel_subviewport_container.gd" id="3_3bd26"]
 [ext_resource type="Texture2D" uid="uid://d0qdc4fpkw8f6" path="res://assests/mute.png" id="4_01nil"]
-[ext_resource type="Script" path="res://scenes/mute_button.gd" id="5_l41li"]
-[ext_resource type="Script" path="res://scenes/main_gameplay/lights_sub_viewport.gd" id="6_7hsh6"]
+[ext_resource type="Script" uid="uid://djmukodea77gb" path="res://scenes/mute_button.gd" id="5_l41li"]
+[ext_resource type="Script" uid="uid://gqua4txmpb5j" path="res://scenes/main_gameplay/lights_sub_viewport.gd" id="6_7hsh6"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_jtuy4"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_a1rh6"]
 shader = ExtResource("2_n2ft6")
-shader_parameter/vertex_offset = null
+shader_parameter/vertex_offset = Vector2(0, 0)
 
 [node name="GameRoot" type="Node"]
 script = ExtResource("1_waueg")
@@ -28,7 +28,7 @@ script = ExtResource("6_7hsh6")
 [node name="SmoothPixelSubViewportContainer" type="SubViewportContainer" parent="."]
 texture_filter = 2
 texture_repeat = 1
-material = SubResource("ShaderMaterial_jtuy4")
+material = SubResource("ShaderMaterial_a1rh6")
 offset_right = 512.0
 offset_bottom = 512.0
 script = ExtResource("3_3bd26")

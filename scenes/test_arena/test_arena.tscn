@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://d320so74fmvcx"]
 
-[ext_resource type="Script" path="res://scenes/test_arena/test_arena.gd" id="1_paqsb"]
+[ext_resource type="Script" uid="uid://cdjiuncfm4h4u" path="res://scenes/test_arena/test_arena.gd" id="1_paqsb"]
 [ext_resource type="PackedScene" uid="uid://dhyrtqf8cqygs" path="res://objects/units/goblin/goblin.tscn" id="2_1rurq"]
 [ext_resource type="PackedScene" uid="uid://brfcq7g5e0ywk" path="res://objects/buildings/tesla_turret/tesla_turret.tscn" id="3_2m36v"]
 [ext_resource type="PackedScene" uid="uid://cctuk3jdnuphy" path="res://objects/units/rat/rat.tscn" id="5_80epe"]

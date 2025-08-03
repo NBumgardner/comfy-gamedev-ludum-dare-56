@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Blueprint" load_steps=3 format=3 uid="uid://cpprxo6ajslx7"]
 
-[ext_resource type="Script" path="res://resource_types/blueprint.gd" id="2_bfux4"]
+[ext_resource type="Script" uid="uid://kspe1fjeiqtn" path="res://resource_types/blueprint.gd" id="2_bfux4"]
 [ext_resource type="PackedScene" uid="uid://byhy28k1iynxf" path="res://objects/buildings/castle/castle.tscn" id="2_j3prc"]
 
 [resource]

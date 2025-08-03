@@ -1,7 +1,7 @@
 [gd_scene load_steps=11 format=3 uid="uid://cctuk3jdnuphy"]
 
-[ext_resource type="Script" path="res://objects/units/rat/rat.gd" id="1_nwvp7"]
-[ext_resource type="Script" path="res://addons/beehave/blackboard.gd" id="2_m0snn"]
+[ext_resource type="Script" uid="uid://bx2mjo3u7boyq" path="res://objects/units/rat/rat.gd" id="1_nwvp7"]
+[ext_resource type="Script" uid="uid://b18qu2mvba3it" path="res://addons/beehave/blackboard.gd" id="2_m0snn"]
 [ext_resource type="PackedScene" uid="uid://cwgjmu72i5ar8" path="res://behaviors/trees/SapperMeleeUnitBehavior.tscn" id="3_t3dac"]
 [ext_resource type="Texture2D" uid="uid://cvadm2rfv2sie" path="res://objects/units/rat/rat_friend.png" id="5_3ysjb"]
 

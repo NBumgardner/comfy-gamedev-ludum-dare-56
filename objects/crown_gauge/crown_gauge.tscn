@@ -2,8 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://cfdr3q2h3sx5t" path="res://objects/ui_canvas_layer/window1.png" id="1_n40uv"]
 [ext_resource type="Theme" uid="uid://pn8tudlpqcyc" path="res://game_ui_theme.tres" id="1_y5oq4"]
-[ext_resource type="Script" path="res://objects/crown_gauge/crown_gauge.gd" id="2_g23fb"]
-[ext_resource type="PackedScene" path="res://objects/ui_canvas_layer/crown_widget.tscn" id="2_p4apd"]
+[ext_resource type="Script" uid="uid://km3tj0dxak77" path="res://objects/crown_gauge/crown_gauge.gd" id="2_g23fb"]
+[ext_resource type="PackedScene" uid="uid://cu62tejwqhpaq" path="res://objects/ui_canvas_layer/crown_widget.tscn" id="2_p4apd"]
 
 [node name="CrownGauge" type="NinePatchRect"]
 custom_minimum_size = Vector2(92, 28)

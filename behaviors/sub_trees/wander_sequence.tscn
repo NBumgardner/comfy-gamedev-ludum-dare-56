@@ -1,9 +1,9 @@
 [gd_scene load_steps=5 format=3 uid="uid://d1o1ohfv8jo6g"]
 
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/sequence.gd" id="1_f4niu"]
-[ext_resource type="Script" path="res://behaviors/actions/pick_random_pos_action.gd" id="2_sgp2p"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/time_limiter.gd" id="3_tsd0p"]
-[ext_resource type="Script" path="res://behaviors/actions/move_to_pos_action.gd" id="4_uj4jp"]
+[ext_resource type="Script" uid="uid://deles7ja3bx1t" path="res://addons/beehave/nodes/composites/sequence.gd" id="1_f4niu"]
+[ext_resource type="Script" uid="uid://vlbvjd2ppud4" path="res://behaviors/actions/pick_random_pos_action.gd" id="2_sgp2p"]
+[ext_resource type="Script" uid="uid://5xr0rilrq2b2" path="res://addons/beehave/nodes/decorators/time_limiter.gd" id="3_tsd0p"]
+[ext_resource type="Script" uid="uid://b7ktqyrvbx1p0" path="res://behaviors/actions/move_to_pos_action.gd" id="4_uj4jp"]
 
 [node name="WanderSequence" type="Node"]
 script = ExtResource("1_f4niu")

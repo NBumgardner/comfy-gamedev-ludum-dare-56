@@ -1,7 +1,7 @@
 [gd_scene load_steps=13 format=3 uid="uid://cu62tejwqhpaq"]
 
 [ext_resource type="Texture2D" uid="uid://dlel8iapim1ck" path="res://objects/ui_canvas_layer/crown.png" id="1_x1x56"]
-[ext_resource type="Script" path="res://objects/ui_canvas_layer/crown_widget.gd" id="2_0jvkp"]
+[ext_resource type="Script" uid="uid://cgidlk5gmvfbb" path="res://objects/ui_canvas_layer/crown_widget.gd" id="2_0jvkp"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_61d2p"]
 atlas = ExtResource("1_x1x56")

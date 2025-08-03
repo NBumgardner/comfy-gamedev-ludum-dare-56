@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://xd3tbhjjo3gt"]
 
-[ext_resource type="Script" path="res://node_types/building.gd" id="1_0uyvp"]
+[ext_resource type="Script" uid="uid://cxdsmvvbs50oe" path="res://node_types/building.gd" id="1_0uyvp"]
 [ext_resource type="PackedScene" uid="uid://brfxkbq7b4brm" path="res://objects/spawner_node/spawner.tscn" id="3_fe2g0"]
 [ext_resource type="SpriteFrames" uid="uid://1clap7m4r8p2" path="res://objects/buildings/spawner_rat/spawner_rat_frames.tres" id="3_npqmq"]
 [ext_resource type="PackedScene" uid="uid://cctuk3jdnuphy" path="res://objects/units/rat/rat.tscn" id="4_kkqcb"]

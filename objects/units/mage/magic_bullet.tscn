@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://d2ucthodfoalv"]
 
-[ext_resource type="Script" path="res://objects/units/mage/magic_bullet.gd" id="1_pnhu7"]
+[ext_resource type="Script" uid="uid://43jovxvkglgb" path="res://objects/units/mage/magic_bullet.gd" id="1_pnhu7"]
 [ext_resource type="Texture2D" uid="uid://co37etkegljwk" path="res://assests/magic_bullet.png" id="2_lxbgi"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_b6lbh"]

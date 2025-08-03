@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://c27cjc23wfk0c"]
 
-[ext_resource type="Script" path="res://node_types/building.gd" id="1_rot6r"]
+[ext_resource type="Script" uid="uid://cxdsmvvbs50oe" path="res://node_types/building.gd" id="1_rot6r"]
 [ext_resource type="SpriteFrames" uid="uid://5fa0ko4lcgj3" path="res://objects/buildings/spawner_bomber/spawner_bomber_frames.tres" id="3_ts45b"]
 [ext_resource type="PackedScene" uid="uid://brfxkbq7b4brm" path="res://objects/spawner_node/spawner.tscn" id="4_457xc"]
 [ext_resource type="PackedScene" uid="uid://b4fedx0v1ihs8" path="res://objects/units/bomber/bomber.tscn" id="5_mxtjw"]

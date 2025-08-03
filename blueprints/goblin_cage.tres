@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Blueprint" load_steps=4 format=3 uid="uid://c1d1847aurbhm"]
 
 [ext_resource type="PackedScene" uid="uid://dpgndtvfvogc6" path="res://objects/buildings/goblin_cage/goblin_cage_hotbar.tscn" id="1_gsgoe"]
-[ext_resource type="Script" path="res://resource_types/blueprint.gd" id="2_n0l81"]
+[ext_resource type="Script" uid="uid://kspe1fjeiqtn" path="res://resource_types/blueprint.gd" id="2_n0l81"]
 [ext_resource type="PackedScene" uid="uid://ddirig8exg3qy" path="res://objects/buildings/goblin_cage/goblin_cage.tscn" id="3_b4qdw"]
 
 [resource]

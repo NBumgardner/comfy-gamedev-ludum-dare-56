@@ -1,6 +1,6 @@
 [gd_scene load_steps=24 format=3 uid="uid://ddewpo8jj227y"]
 
-[ext_resource type="Script" path="res://objects/buildings/buffer/buffer.gd" id="1_u0i3h"]
+[ext_resource type="Script" uid="uid://b6gndls8u37a4" path="res://objects/buildings/buffer/buffer.gd" id="1_u0i3h"]
 [ext_resource type="Texture2D" uid="uid://h28svlncv874" path="res://objects/buildings/buffer/bass_drop.png" id="2_wrml6"]
 [ext_resource type="PackedScene" uid="uid://7t4at5tsxrvm" path="res://objects/smoke/smoke.tscn" id="3_o2odo"]
 [ext_resource type="PackedScene" uid="uid://bg65k1pq8wpju" path="res://objects/healthbar/healthbar.tscn" id="4_bcyxl"]

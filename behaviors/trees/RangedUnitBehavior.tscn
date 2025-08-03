@@ -1,22 +1,22 @@
 [gd_scene load_steps=14 format=3 uid="uid://dgu5g76vrnjo8"]
 
-[ext_resource type="Script" path="res://addons/beehave/nodes/beehave_tree.gd" id="1_3g1kh"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/sequence_reactive.gd" id="3_35t63"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/selector.gd" id="4_5sgee"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/selector_reactive.gd" id="4_5ydls"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/leaves/blackboard_compare.gd" id="5_56gve"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/failer.gd" id="6_srfir"]
-[ext_resource type="Script" path="res://behaviors/actions/reset_target_action.gd" id="7_8rvmh"]
-[ext_resource type="Script" path="res://behaviors/actions/select_target_action.gd" id="8_6ramu"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/succeeder.gd" id="9_tbkm3"]
-[ext_resource type="Script" path="res://behaviors/actions/move_to_target_action.gd" id="10_13hwe"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/cooldown.gd" id="11_qq5rj"]
+[ext_resource type="Script" uid="uid://dr3w6pnuc1lxu" path="res://addons/beehave/nodes/beehave_tree.gd" id="1_3g1kh"]
+[ext_resource type="Script" uid="uid://cvqli8bkjsnht" path="res://addons/beehave/nodes/composites/sequence_reactive.gd" id="3_35t63"]
+[ext_resource type="Script" uid="uid://lbfyqbgidfh3" path="res://addons/beehave/nodes/composites/selector.gd" id="4_5sgee"]
+[ext_resource type="Script" uid="uid://cert3c0qklhdm" path="res://addons/beehave/nodes/composites/selector_reactive.gd" id="4_5ydls"]
+[ext_resource type="Script" uid="uid://bddo3hawbstcp" path="res://addons/beehave/nodes/leaves/blackboard_compare.gd" id="5_56gve"]
+[ext_resource type="Script" uid="uid://goyovqtbcgg" path="res://addons/beehave/nodes/decorators/failer.gd" id="6_srfir"]
+[ext_resource type="Script" uid="uid://0c87qrlbaeo8" path="res://behaviors/actions/reset_target_action.gd" id="7_8rvmh"]
+[ext_resource type="Script" uid="uid://c2riip8mlx2ag" path="res://behaviors/actions/select_target_action.gd" id="8_6ramu"]
+[ext_resource type="Script" uid="uid://bo812rwfpxwae" path="res://addons/beehave/nodes/decorators/succeeder.gd" id="9_tbkm3"]
+[ext_resource type="Script" uid="uid://bt686suimxg04" path="res://behaviors/actions/move_to_target_action.gd" id="10_13hwe"]
+[ext_resource type="Script" uid="uid://di0vt667dktsy" path="res://addons/beehave/nodes/decorators/cooldown.gd" id="11_qq5rj"]
 [ext_resource type="PackedScene" uid="uid://d1o1ohfv8jo6g" path="res://behaviors/sub_trees/wander_sequence.tscn" id="12_apnpe"]
-[ext_resource type="Script" path="res://behaviors/actions/shoot_projectile_action.gd" id="12_bqrsw"]
+[ext_resource type="Script" uid="uid://dac5lrhqb4ld0" path="res://behaviors/actions/shoot_projectile_action.gd" id="12_bqrsw"]
 
 [node name="RangedUnitBehavior" type="Node" node_paths=PackedStringArray("blackboard", "actor")]
 script = ExtResource("1_3g1kh")
-blackboard = NodePath("@Node@359703")
+blackboard = NodePath("@Node@24218")
 actor = NodePath("")
 
 [node name="SelectorReactiveComposite" type="Node" parent="."]

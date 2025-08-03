@@ -1,20 +1,20 @@
 [gd_scene load_steps=12 format=3 uid="uid://ddf31kmkx8d28"]
 
-[ext_resource type="Script" path="res://addons/beehave/nodes/beehave_tree.gd" id="1_nc440"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/selector.gd" id="3_bos4d"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/selector_reactive.gd" id="4_crpfx"]
-[ext_resource type="Script" path="res://behaviors/actions/select_target_action.gd" id="5_bt8yp"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/sequence_reactive.gd" id="5_rrgpk"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/leaves/blackboard_compare.gd" id="6_qjt54"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/failer.gd" id="6_u4l24"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/succeeder.gd" id="7_7u3p0"]
+[ext_resource type="Script" uid="uid://dr3w6pnuc1lxu" path="res://addons/beehave/nodes/beehave_tree.gd" id="1_nc440"]
+[ext_resource type="Script" uid="uid://lbfyqbgidfh3" path="res://addons/beehave/nodes/composites/selector.gd" id="3_bos4d"]
+[ext_resource type="Script" uid="uid://cert3c0qklhdm" path="res://addons/beehave/nodes/composites/selector_reactive.gd" id="4_crpfx"]
+[ext_resource type="Script" uid="uid://c2riip8mlx2ag" path="res://behaviors/actions/select_target_action.gd" id="5_bt8yp"]
+[ext_resource type="Script" uid="uid://cvqli8bkjsnht" path="res://addons/beehave/nodes/composites/sequence_reactive.gd" id="5_rrgpk"]
+[ext_resource type="Script" uid="uid://bddo3hawbstcp" path="res://addons/beehave/nodes/leaves/blackboard_compare.gd" id="6_qjt54"]
+[ext_resource type="Script" uid="uid://goyovqtbcgg" path="res://addons/beehave/nodes/decorators/failer.gd" id="6_u4l24"]
+[ext_resource type="Script" uid="uid://bo812rwfpxwae" path="res://addons/beehave/nodes/decorators/succeeder.gd" id="7_7u3p0"]
 [ext_resource type="PackedScene" uid="uid://crvth1acdnxn3" path="res://behaviors/sub_trees/attack_loop.tscn" id="7_bfak1"]
-[ext_resource type="Script" path="res://behaviors/actions/reset_target_action.gd" id="9_epyhm"]
+[ext_resource type="Script" uid="uid://0c87qrlbaeo8" path="res://behaviors/actions/reset_target_action.gd" id="9_epyhm"]
 [ext_resource type="PackedScene" uid="uid://d1o1ohfv8jo6g" path="res://behaviors/sub_trees/wander_sequence.tscn" id="13_ero64"]
 
 [node name="MeleeUnitBehavior" type="Node" node_paths=PackedStringArray("blackboard", "actor")]
 script = ExtResource("1_nc440")
-blackboard = NodePath("@Node@350545")
+blackboard = NodePath("@Node@22014")
 actor = NodePath("")
 
 [node name="SelectorReactiveComposite" type="Node" parent="."]

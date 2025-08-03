@@ -1,19 +1,19 @@
 [gd_scene load_steps=11 format=3 uid="uid://c8qvbe6qpagvn"]
 
-[ext_resource type="Script" path="res://addons/beehave/nodes/beehave_tree.gd" id="1_2owjf"]
-[ext_resource type="Script" path="res://behaviors/actions/select_target_action.gd" id="4_27ph1"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/selector_reactive.gd" id="4_vxrqn"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/decorators/failer.gd" id="6_uuxt6"]
-[ext_resource type="Script" path="res://behaviors/actions/reset_target_action.gd" id="7_0qw8l"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/sequence_reactive.gd" id="9_i65ye"]
+[ext_resource type="Script" uid="uid://dr3w6pnuc1lxu" path="res://addons/beehave/nodes/beehave_tree.gd" id="1_2owjf"]
+[ext_resource type="Script" uid="uid://c2riip8mlx2ag" path="res://behaviors/actions/select_target_action.gd" id="4_27ph1"]
+[ext_resource type="Script" uid="uid://cert3c0qklhdm" path="res://addons/beehave/nodes/composites/selector_reactive.gd" id="4_vxrqn"]
+[ext_resource type="Script" uid="uid://goyovqtbcgg" path="res://addons/beehave/nodes/decorators/failer.gd" id="6_uuxt6"]
+[ext_resource type="Script" uid="uid://0c87qrlbaeo8" path="res://behaviors/actions/reset_target_action.gd" id="7_0qw8l"]
+[ext_resource type="Script" uid="uid://cvqli8bkjsnht" path="res://addons/beehave/nodes/composites/sequence_reactive.gd" id="9_i65ye"]
 [ext_resource type="PackedScene" uid="uid://d1o1ohfv8jo6g" path="res://behaviors/sub_trees/wander_sequence.tscn" id="9_kde3v"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/leaves/blackboard_compare.gd" id="10_5gohv"]
-[ext_resource type="Script" path="res://addons/beehave/nodes/composites/selector.gd" id="11_lqsas"]
+[ext_resource type="Script" uid="uid://bddo3hawbstcp" path="res://addons/beehave/nodes/leaves/blackboard_compare.gd" id="10_5gohv"]
+[ext_resource type="Script" uid="uid://lbfyqbgidfh3" path="res://addons/beehave/nodes/composites/selector.gd" id="11_lqsas"]
 [ext_resource type="PackedScene" uid="uid://crvth1acdnxn3" path="res://behaviors/sub_trees/attack_loop.tscn" id="11_pao3p"]
 
 [node name="AntipersonelUnitBehavior" type="Node" node_paths=PackedStringArray("blackboard", "actor")]
 script = ExtResource("1_2owjf")
-blackboard = NodePath("@Node@350808")
+blackboard = NodePath("@Node@22012")
 actor = NodePath("")
 
 [node name="SelectorReactiveComposite" type="Node" parent="."]

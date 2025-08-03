@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://bjiw5nd1xocui"]
 
-[ext_resource type="Script" path="res://objects/buildings/rock_turret/rock.gd" id="1_7t7py"]
+[ext_resource type="Script" uid="uid://dg81lwvdik2vx" path="res://objects/buildings/rock_turret/rock.gd" id="1_7t7py"]
 [ext_resource type="Texture2D" uid="uid://hri0avg4s103" path="res://objects/buildings/rock_turret/blue_boulder.png" id="2_e764y"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2b1r3"]

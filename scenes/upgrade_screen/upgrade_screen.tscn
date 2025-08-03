@@ -1,15 +1,15 @@
 [gd_scene load_steps=13 format=3 uid="uid://d1ugnu2qn0ycj"]
 
 [ext_resource type="PackedScene" uid="uid://bt8p4a8oaj6cp" path="res://scenes/main_gameplay/background_canvas_layer.tscn" id="1_p7xf6"]
-[ext_resource type="Script" path="res://scenes/upgrade_screen/upgrade_screen.gd" id="1_u0sp3"]
-[ext_resource type="Shader" path="res://materials/expensive_palette_swap.gdshader" id="2_jhlcq"]
+[ext_resource type="Script" uid="uid://brtmhqi5k0d8v" path="res://scenes/upgrade_screen/upgrade_screen.gd" id="1_u0sp3"]
+[ext_resource type="Shader" uid="uid://brihw3yjq1ta7" path="res://materials/expensive_palette_swap.gdshader" id="2_jhlcq"]
 [ext_resource type="Texture2D" uid="uid://bvt4rkp8euckn" path="res://palette_night.png" id="3_o8q28"]
 [ext_resource type="Texture2D" uid="uid://b5jl3r10ypjqm" path="res://palette_night_transition2.png" id="4_iiv1s"]
 [ext_resource type="Texture2D" uid="uid://d0gdncj3ujd12" path="res://palette_night_transition.png" id="5_p4h2u"]
 [ext_resource type="Texture2D" uid="uid://bgrp5vhsqt8cu" path="res://palette.png" id="6_c0wod"]
-[ext_resource type="Script" path="res://scenes/main_gameplay/night_effect.gd" id="7_h0oj5"]
+[ext_resource type="Script" uid="uid://ctw0com7hhxrd" path="res://scenes/main_gameplay/night_effect.gd" id="7_h0oj5"]
 [ext_resource type="PackedScene" uid="uid://bocnscn2kxeon" path="res://objects/ui_canvas_layer/ui_canvas_layer.tscn" id="8_tb1ro"]
-[ext_resource type="Script" path="res://node_types/camera_shake.gd" id="10_7rk8l"]
+[ext_resource type="Script" uid="uid://b6p7cln3kx6xj" path="res://node_types/camera_shake.gd" id="10_7rk8l"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_g1p6q"]
 viewport_path = NodePath("LightsSubViewport")

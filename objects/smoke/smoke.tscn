@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://7t4at5tsxrvm"]
 
 [ext_resource type="Texture2D" uid="uid://da8l87i1n78s2" path="res://particles/soft_circle.tres" id="1_m1se5"]
-[ext_resource type="Script" path="res://objects/smoke/smoke.gd" id="2_w2d4u"]
+[ext_resource type="Script" uid="uid://b2ld1frthn5e3" path="res://objects/smoke/smoke.gd" id="2_w2d4u"]
 
 [sub_resource type="Curve" id="Curve_jetkp"]
 _data = [Vector2(0, 0.984906), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
